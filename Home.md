@@ -1,6 +1,7 @@
 ## Team 09 Wiki 🧑‍💻👩‍💻🧑‍💻👩‍💻🧑‍💻
 
 ### Common
+- 프로젝트 요구사항 (Link)(https://lucas.codesquad.kr/masters-2021/course/%EB%A7%88%EC%8A%A4%ED%84%B0%EC%A6%88-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2021/%EC%9D%B4%EC%8A%88%EA%B4%80%EB%A6%AC-%EC%84%9C%EB%B9%84%EC%8A%A4) 
 - 회의록 [Link](https://github.com/kjk402/issue-tracker/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### BE 
