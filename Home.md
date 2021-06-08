@@ -12,4 +12,4 @@
 - 공부할 내용 정리 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BFE%5D-%EA%B3%B5%EB%B6%80%ED%95%A0-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 
 ### iOS
-- [Link](#)
+- 모바일 기획서 분석 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BiOS%5D-모바일-기획서-분석)
