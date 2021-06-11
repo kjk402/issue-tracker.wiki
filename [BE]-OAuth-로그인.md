@@ -32,3 +32,9 @@ accessToken: "awenjgioawehgioaq2huy89578902awtu9237689tq2a358uvqj234n7y589q2346t
 }
 ```
 #### 4. 획득한 jwt토큰(위의 accessToken)을 가지고 api를 요청한다
+- jwt토큰은 Request Header의 Authorization에 첨부한다
+- 첨부할때, 토큰 앞에 "bearer"를 붙여준다
+```
+예시
+Authorization : "bearer awenjgioawehgioaq2huy89578902awtu9237689tq2a358uvqj234n7y589q2346tai893y78ta3480iua3-049yh49"
+```
