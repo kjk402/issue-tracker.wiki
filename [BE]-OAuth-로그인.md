@@ -11,6 +11,9 @@ Response 예시
   "scope": "user"
 }
 ```
+- User-Agent 예시
+![image](https://user-images.githubusercontent.com/59398492/121648585-a085d380-cad2-11eb-82cf-ba2faf32b8be.png)
+
 #### 2. 깃헙 인증서버를 통해 `Authorization Code`를 획득한다
 - IOS의 경우, Callback URL의 `Scheme`은 다음과 같다
 ```
