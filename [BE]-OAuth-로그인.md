@@ -12,6 +12,10 @@ Response 예시
 }
 ```
 #### 2. 깃헙 인증서버를 통해 `Authorization Code`를 획득한다
+- IOS의 경우, Callback URL의 `Scheme`은 다음과 같다
+```
+issuetracker://auth
+```
 #### 3. API서버의 callback url로 `Authorization Code`를 담아 로그인을 요청한다
 ```
 http://ec2-13-124-158-166.ap-northeast-2.compute.amazonaws.com/api/users/github/callback
