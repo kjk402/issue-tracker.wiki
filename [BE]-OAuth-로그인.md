@@ -18,7 +18,7 @@ issuetracker://auth
 ```
 #### 3. API서버의 callback url로 `Authorization Code`를 담아 로그인을 요청한다
 ```
-http://ec2-13-124-158-166.ap-northeast-2.compute.amazonaws.com/api/users/github/callback
+http://ec2-13-124-158-166.ap-northeast-2.compute.amazonaws.com/api/users/github/callback?code=codeawefwef
 ```
 ```
 로그인 성공시 아래와 같은 정보를 획득할 수 있다
