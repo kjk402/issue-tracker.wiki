@@ -10,6 +10,7 @@
 - OAuth 사용설명서 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BBE%5D-OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
 ### FE
+- 프론트 기획서 분석 [Link](https://www.figma.com/file/SW21Kg5JmsZ1hPLyfUaa9N/FE_%EC%9D%B4%EC%8A%88%ED%8A%B8%EB%9E%98%EC%BB%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=71%3A974)
 - 공부할 내용 정리 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BFE%5D-%EA%B3%B5%EB%B6%80%ED%95%A0-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 - 스터디 레퍼런스 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BFE%5D-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
 
