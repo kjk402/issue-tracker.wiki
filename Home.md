@@ -8,6 +8,7 @@
 ### BE 
 - 이슈트래커 기획서 분석 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BBE%5D-%EC%9D%B4%EC%8A%88-%ED%8A%B8%EB%9E%98%EC%BB%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C-%EB%B6%84%EC%84%9D)
 - OAuth 사용설명서 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BBE%5D-OAuth-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+- 이슈 검색필터 사용설명서 [Link](https://github.com/kjk402/issue-tracker/wiki/%5BBE%5D-%EC%9D%B4%EC%8A%88-%EA%B2%80%EC%83%89-%ED%95%84%ED%84%B0-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ### FE
 - 프론트 기획서 분석 [Link](https://www.figma.com/file/SW21Kg5JmsZ1hPLyfUaa9N/FE_%EC%9D%B4%EC%8A%88%ED%8A%B8%EB%9E%98%EC%BB%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C?node-id=71%3A974)
